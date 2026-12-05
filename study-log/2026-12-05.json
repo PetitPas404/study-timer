@@ -19,9 +19,17 @@
           "endTime": "17:57",
           "memo": "",
           "pausedSeconds": 2687
+        },
+        {
+          "id": 1796464521220,
+          "subject": "数学",
+          "seconds": 1075,
+          "startTime": "18:37",
+          "endTime": "18:55",
+          "memo": ""
         }
       ]
     }
   },
-  "exportedAt": "2026-12-05T08:57:41.676Z"
+  "exportedAt": "2026-12-05T09:55:26.224Z"
 }
