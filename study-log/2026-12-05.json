@@ -27,9 +27,17 @@
           "startTime": "18:37",
           "endTime": "18:55",
           "memo": ""
+        },
+        {
+          "id": 1796471326212,
+          "subject": "応用情報",
+          "seconds": 2531,
+          "startTime": "20:01",
+          "endTime": "20:48",
+          "memo": ""
         }
       ]
     }
   },
-  "exportedAt": "2026-12-05T09:55:26.224Z"
+  "exportedAt": "2026-12-05T11:48:51.215Z"
 }
