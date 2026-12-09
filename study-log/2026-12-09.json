@@ -34,9 +34,17 @@
           "startTime": "19:45",
           "endTime": "20:28",
           "memo": ""
+        },
+        {
+          "id": 1796817026124,
+          "subject": "英語",
+          "seconds": 1323,
+          "startTime": "20:28",
+          "endTime": "20:50",
+          "memo": ""
         }
       ]
     }
   },
-  "exportedAt": "2026-12-09T11:28:05.479Z"
+  "exportedAt": "2026-12-09T11:50:28.682Z"
 }
